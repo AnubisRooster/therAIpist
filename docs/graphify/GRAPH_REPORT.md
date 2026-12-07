@@ -1,7 +1,7 @@
-# Graph Report - therAIpist  (2026-11-30)
+# Graph Report - therAIpist  (2026-12-07)
 
 ## Corpus Check
-- 221 files · ~350,283 words
+- 221 files · ~350,531 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 10 file(s) not represented in the graph (top: (none) 2, .ini 1, .jsonl 1)
 
