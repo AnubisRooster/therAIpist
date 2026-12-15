@@ -1,13 +1,13 @@
-# Graph Report - therAIpist  (2026-12-07)
+# Graph Report - therAIpist  (2026-12-15)
 
 ## Corpus Check
-- 221 files · ~350,531 words
+- 221 files · ~350,573 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 10 file(s) not represented in the graph (top: (none) 2, .ini 1, .jsonl 1)
 
 ## Summary
-- 2812 nodes · 7219 edges · 153 communities (108 shown, 45 thin omitted)
-- Extraction: 87% EXTRACTED · 13% INFERRED · 0% AMBIGUOUS · INFERRED: 924 edges (avg confidence: 0.86)
+- 2812 nodes · 7218 edges · 153 communities (108 shown, 45 thin omitted)
+- Extraction: 87% EXTRACTED · 13% INFERRED · 0% AMBIGUOUS · INFERRED: 923 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
@@ -633,7 +633,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **What connects `PackageDescription`, `CryptoKit`, `CommonCrypto` to the rest of the system?**
   _210 weakly-connected nodes found - possible missing edges._
 - **Should `cytoscape.min.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.05067920585161965 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05041797283176593 - nodes in this community are weakly interconnected._
 - **Why does `Foundation` connect `Foundation` to `PINService`, `.makeInMemoryContainer()`, `BackupRestorePlan`, `AgentContext`, `SafetyServiceTests`, `LocalModel`, `LocalLLMEngine`, `AutoBackupService`, `.buildIncremental()`, `SwiftData`, `String`, `Codable`, `InsightService`, `KeychainService`, `String`, `.recallRelevant()`, `PersonaKind`, `NoteModel`, `Persona`, `LLMError`, `OpenRouterModel`, `SwiftUI`, `Float`, `DashboardService`, `AppleFoundationEngine`, `AggregatedGraph`, `EmbeddingService`, `TTSKeyProvider`?**
   _High betweenness centrality (0.046) - this node is a cross-community bridge._
 - **Are the 31 inferred relationships involving `ChatService` (e.g. with `AgentOrchestrator` and `.testAssistantBubbleIsBadgedWithCapturedInsights()`) actually correct?**
